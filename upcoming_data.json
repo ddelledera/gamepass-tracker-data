@@ -1,13 +1,9 @@
 {
-  "updatedAt": "2026-11-30T18:22:49.887205+00:00",
+  "updatedAt": "2026-12-02T01:13:58.601449+00:00",
   "upcomingWithDate": [
     {
       "title": "Vapor World: Over The Mind",
       "approxLabel": "June 2026"
-    },
-    {
-      "title": "Hela: Of Mice & Magic",
-      "exactDate": "2026-12-01"
     },
     {
       "title": "Dumpster Gang",
@@ -121,36 +117,56 @@
   ],
   "leavingSoon": [
     {
-      "title": "Aliens: Dark Descent",
-      "exactDate": "2026-11-30"
+      "title": "A Game About Digging A Hole",
+      "exactDate": "2026-12-15"
     },
     {
-      "title": "Banishers: Ghosts of New Eden",
-      "exactDate": "2026-11-30"
+      "title": "Clone Drone in the Danger Zone",
+      "exactDate": "2026-12-15"
     },
     {
-      "title": "DreamWorks Gabby’s Dollhouse: Ready to Party",
-      "exactDate": "2026-11-30"
+      "title": "For The King II",
+      "exactDate": "2026-12-15"
     },
     {
-      "title": "Generation Zero",
-      "exactDate": "2026-11-30"
+      "title": "Lost Records: Bloom & Rage",
+      "exactDate": "2026-12-15"
     },
     {
-      "title": "Kill It With Fire! 2",
-      "exactDate": "2026-11-30"
+      "title": "Monster Sanctuary",
+      "exactDate": "2026-12-15"
     },
     {
-      "title": "Moving Out 2",
-      "exactDate": "2026-11-30"
+      "title": "Symphonia",
+      "exactDate": "2026-12-15"
     },
     {
-      "title": "Star Trucker",
-      "exactDate": "2026-11-30"
+      "title": "Brews & Bastards",
+      "exactDate": "2026-12-31"
     },
     {
-      "title": "Totally Reliable Delivery Service",
-      "exactDate": "2026-11-30"
+      "title": "Final Fantasy",
+      "exactDate": "2026-12-31"
+    },
+    {
+      "title": "House Flipper",
+      "exactDate": "2026-12-31"
+    },
+    {
+      "title": "Legend of Mana",
+      "exactDate": "2026-12-31"
+    },
+    {
+      "title": "Nickelodeon All-Star Brawl 2",
+      "exactDate": "2026-12-31"
+    },
+    {
+      "title": "Trials of Mana",
+      "exactDate": "2026-12-31"
+    },
+    {
+      "title": "Visions of Mana",
+      "exactDate": "2026-12-31"
     }
   ]
 }
