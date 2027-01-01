@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:54:09.557772+00:00",
+  "updatedAt": "2027-01-01T14:30:19.122137+00:00",
   "upcomingWithDate": [
     {
       "title": "Vapor World: Over The Mind",
@@ -106,38 +106,5 @@
       "title": "Son of Thanjai"
     }
   ],
-  "leavingSoon": [
-    {
-      "title": "Arkheron (Game Preview)",
-      "exactDate": "2026-12-31"
-    },
-    {
-      "title": "Brews & Bastards",
-      "exactDate": "2026-12-31"
-    },
-    {
-      "title": "Final Fantasy",
-      "exactDate": "2026-12-31"
-    },
-    {
-      "title": "House Flipper",
-      "exactDate": "2026-12-31"
-    },
-    {
-      "title": "Legend of Mana",
-      "exactDate": "2026-12-31"
-    },
-    {
-      "title": "Nickelodeon All-Star Brawl 2",
-      "exactDate": "2026-12-31"
-    },
-    {
-      "title": "Trials of Mana",
-      "exactDate": "2026-12-31"
-    },
-    {
-      "title": "Visions of Mana",
-      "exactDate": "2026-12-31"
-    }
-  ]
+  "leavingSoon": []
 }
